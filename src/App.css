@@ -40,3 +40,69 @@
 .read-the-docs {
   color: #888;
 }
+
+.todo-section {
+  margin-top: 2rem;
+  padding: 2rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #1a1a1a;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.todo-section h2 {
+  margin-bottom: 1rem;
+  color: #00ff88;
+}
+
+.todo-section input {
+  padding: 0.5rem;
+  margin-right: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.todo-section button {
+  padding: 0.5rem 1rem;
+  background-color: #646cff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+.todo-section button:hover {
+  background-color: #535bf2;
+}
+
+.todo-section ul {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.todo-section li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+  background-color: black;
+  border: 1px solid #eee;
+  border-radius: 4px;
+}
+
+.todo-section li button {
+  background-color: #ff6b6b;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.9rem;
+}
+
+.todo-section li button:hover {
+  background-color: #ff5252;
+}
